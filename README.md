@@ -62,6 +62,8 @@ Dataset Link: https://www.openml.org/search?type=data&sort=runs&id=31
 1. Logistic Regression
 2. Decision Tree Classifier
 3. Random Forest Classifier
+## 5.Google Colab Notebook 
+https://colab.research.google.com/drive/10hGvJlsveuDQZODKtm68_xOBlCMvobyR
 
 ## 6. Project Workflow
 
